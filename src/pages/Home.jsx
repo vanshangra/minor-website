@@ -1,4 +1,4 @@
-import { TITLE, AUTHORS, DEPT, STATS, OBJECTIVES, HIGHLIGHTS, FUNNEL } from '../data.js'
+import { TITLE, AUTHORS, GUIDANCE, DEPT, STATS, OBJECTIVES, HIGHLIGHTS, FUNNEL } from '../data.js'
 import { Section, Card, Stat, Notice, chartTip } from '../components/ui.jsx'
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'recharts'
 
@@ -6,9 +6,10 @@ export default function Home({ go }) {
   return (
     <>
       <div className="mb-10 rounded-3xl bg-gradient-to-br from-ink via-brand-700 to-brand-500 p-6 text-white shadow-xl sm:p-10 animate-rise">
-        <p className="mb-3 text-xs uppercase tracking-widest text-brand-100">Research project · BPIT Delhi</p>
+        <p className="mb-3 text-xs uppercase tracking-widest text-brand-100">Research Project</p>
         <h1 className="!text-white text-2xl font-bold leading-tight sm:text-4xl">{TITLE}</h1>
         <p className="mt-4 text-sm text-brand-100">{AUTHORS.join(' · ')}</p>
+        <p className="mt-1 text-sm text-brand-100">{GUIDANCE}</p>
         <p className="mt-1 text-xs text-brand-100/80">{DEPT}</p>
         <div className="mt-6 flex flex-wrap gap-3">
           <button onClick={() => go('results')} className="rounded-xl bg-white px-5 py-2 text-sm font-semibold text-brand-700">Explore results</button>

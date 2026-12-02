@@ -1,6 +1,7 @@
 // All values below are transcribed from the uploaded paper and project report.
 export const TITLE = 'Longitudinal Mental-Health Category Profiling on Reddit: From Post-Level Classification to User-Level Trajectory Forecasting'
-export const AUTHORS = ['Dr. Vishal Khatri (Assoc. Prof.)', 'Vansh Angra', 'Aman Vashisath', 'Harshit Khandelwal']
+export const AUTHORS = ['Vansh Angra', 'Aman Vashisath', 'Harshit Khandelwal']
+export const GUIDANCE = 'Under the guidance of Dr. Vishal Khatri (Associate Professor, CSE)'
 export const DEPT = 'Department of Computer Science and Engineering, Bhagwan Parshuram Institute of Technology, Delhi'
 
 export const CATS = [
@@ -178,7 +179,6 @@ export const LIMITS = [
   ['Single-label assumption', 'Each post receives exactly one category.'],
   ['Statistical power', 'BERT fine-tuned once per configuration without seed variation; 160-post test set cannot separate 1–2 F1 points.'],
   ['Density confounding', 'Trajectory groups are confounded with posting frequency.'],
-  ['Forecast features', 'Only last month\'s profile is used.'],
   ['Error propagation', 'Forecast targets come from classifier predictions, not true labels.'],
   ['Coverage', 'Eight months of 2022, active posters in five subreddits; may not transfer to other platforms.'],
   ['Ethics', 'Public posts from vulnerable communities; usernames appear in intermediate outputs and should be pseudonymised before release.']
